@@ -1,0 +1,22 @@
+{
+  "name": "netstream-netflix-clone",
+  "version": "1.0.0",
+  "description": "A modern Netflix clone built with React",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "netflix",
+    "react",
+    "streaming",
+    "clone"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  }
+}
